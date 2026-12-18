@@ -1,0 +1,16 @@
+category,stage,name,url,resource_type,license_note,verification_note
+教材入口,小学/初中,国家中小学智慧教育平台电子课本,https://basic.smartedu.cn/tchMaterial/,官方平台,教材权利归相关权利人,官方入口
+电子教材,小学/初中,NewCNTextbooks,https://github.com/tyuan529/NewCNTextbooks,教材索引,未见独立许可证,18册人教版数学索引且不归档PDF
+电子教材,小学/初中,tchMaterial-parser,https://github.com/happycola233/tchMaterial-parser,下载工具,代码MIT且教材权利另计,支持三大桌面平台
+电子教材,小学/初中,ChinaTextbook,https://github.com/TapXWorld/ChinaTextbook,PDF合集,未见LICENSE,含小学和初中数学目录
+电子教材,小学/初中,dianzi-keben,https://github.com/zhongyuanqi/dianzi-keben,教材链接索引,未见LICENSE,含小学和初中数学专项目录
+小学数学,小学,china-primary-math-textbook-transcripts,https://github.com/Hippo1096/china-primary-math-textbook-transcripts,教材转录,转录CC-BY-NC-SA-4.0且底层教材权利另计,多版本转录与页码索引
+小学数学,小学,pep-primary-math-taxonomy,https://github.com/xiaowen-pm/pep-primary-math-taxonomy,知识图谱,README标注ODbL-1.0和CC-BY-SA-4.0,12册378个知识点502条依赖边
+小学数学,小学,exam,https://github.com/scott-lei/exam,题库与组卷工具,未见LICENSE,含北师大版和人教版
+小学数学,小学,xiaoxue-chuti-toolbox,https://github.com/gs-apple/xiaoxue-chuti-toolbox,出题工具,PolyForm-Noncommercial-1.0.0,含数学出题和PDF导出
+初中数学,初中,pep-math-taxonomy,https://github.com/xiaowen-pm/pep-math-taxonomy,知识图谱,README标注ODbL-1.0和CC-BY-SA-4.0,6册169个知识点237条依赖边
+初中数学,初中,junior-math-atlas,https://github.com/TTbingo/junior-math-atlas,讲义与互动图谱,未见LICENSE,83篇正文87张图18套互动实验台
+初中数学,初中,zhengxin-math,https://github.com/17159660915/zhengxin-math,备课与章节资料,未见LICENSE,含初一至初三目录
+初中数学,初中,MathKnowledgeAI,https://github.com/evaacme/MathKnowledgeAI,Obsidian学习库,未见LICENSE,含知识点错题练习与复盘
+教研工具,小学,handout-to-courseware,https://github.com/488589095-alt/handout-to-courseware,讲义转课件工具,README标MIT但根目录未见LICENSE,仅两个小学数学案例验证
+教研工具,小学/初中,teacher-lesson-planner,https://github.com/SeaWork-Labs/teacher-lesson-planner,AI备课技能,未见LICENSE,通用工具而非现成数学教案库
